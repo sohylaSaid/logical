@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Logical Operators (Simple)</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="float-up" style="left:10%; width:120px; height:120px; animation-duration:13s;"></div>
+  <div class="float-down" style="right:60%; width:90px; height:90px; animation-duration:11s;"></div>
+  <div class="float-up" style="left:70%; width:150px; height:150px; animation-duration:16s;"></div>
+  <div class="float-down" style="left:85%; width:70px; height:70px; animation-duration:9s;"></div>
+
+  <div class="container">
+    <h3>Logical Operators</h3>
+
+    <label>Enter first boolean (true/false) (have a T-shirt):</label>
+    <input type="text" id="val1">
+
+    <label>Enter second boolean (true/false) (have shoes):</label>
+    <input type="text" id="val2">
+
+    <label>Choose operator:</label>
+    <select id="operator">
+      <option value="&&">&&</option>
+      <option value="||">||</option>
+      <option value="!">!</option>
+    </select>
+
+    <button id="Btn">Evaluate</button>
+
+    <h3>Result: <span id="result"></span></h3>
+  </div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
